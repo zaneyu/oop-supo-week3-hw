@@ -1,4 +1,3 @@
-import java.util.Locale;
 class Pizza{
     private final int size;
     private final boolean cheese;
@@ -40,7 +39,5 @@ public class Q6{
         System.out.println(cheeseOnly);
         System.out.println(toppingOnly);
         System.out.println(full);
-        Locale locale=new Locale.Builder().setLanguage("en").setRegion("GB").build();
-        System.out.println(locale.getDisplayName());
     }
 }
